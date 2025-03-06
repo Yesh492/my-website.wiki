@@ -79,11 +79,15 @@ PASTE THE FOLLOWING BUCKET POLICY:
         }
     ]
 }
+
+
 Click Save changes.
 
 ***
 Open your S3 bucket URL: http://my-website-files-s.s3-website-us-east-1.amazonaws.com/
 
+
+***
 
 # SCREENSHOTS
 ![image](https://github.com/user-attachments/assets/8f64e006-3301-425d-bb2a-da42fba21168)
