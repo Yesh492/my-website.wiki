@@ -8,11 +8,4 @@ This project involves:
 - **Solving AWS EC2 Instance Persistence Issues** (`Special Issue 1` & `Special Issue 2`).
 - **Deploying in S3**.
 
----
-
-## 🔹 GitHub Repository
-To clone this project, use:
-```bash
-git clone https://github.com/yesh492/my-website
-cd my-website
 
