@@ -68,6 +68,8 @@ docker run -d -p 80:80 --restart always --name my-website-container my-website
 http://54.84.111.142
 
 ## SCREENSHOTS
+![image](https://github.com/user-attachments/assets/2ff88c48-a7b2-4223-b1f9-9e275b30e87a)
+
 <img width="1470" alt="Screenshot 2025-03-06 at 12 49 06 AM" src="https://github.com/user-attachments/assets/200e9d8c-1c5f-4df1-be38-1beb7ae50468" />
 
 ![image](https://github.com/user-attachments/assets/3910415f-5ad0-4d7c-9f23-a0837a32aea7)
