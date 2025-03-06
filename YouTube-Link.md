@@ -1,7 +1,7 @@
 
 ---
 
-# **✅ Page 7: YouTube Link**
+# YouTube Link**
 📌 **Title:** `YouTube Link`
 ```markdown
 # 🎥 YouTube Video
