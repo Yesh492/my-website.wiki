@@ -7,11 +7,10 @@ This project involves:
 - **Documenting the process in GitHub Wiki** with screenshots.
 - **Solving AWS EC2 Instance Persistence Issues** (`Special Issue 1` & `Special Issue 2`).
 
-## 📖 Documentation Index
-- [Setup & Installation](Setup-&-Installation)
-- [AWS S3 Deployment](AWS-S3-Deployment)
-- [AWS EC2 Deployment](AWS-EC2-Deployment)
-- [Docker Creation](Docker-Creation)
-- [Special Issues](Special-Issues)
-- [YouTube Link](YouTube-Link)
-- [Troubleshooting](Troubleshooting)
+---
+
+## 🔹 GitHub Repository
+To clone this project, use:
+```bash
+git clone https://github.com/your-github-username/your-repo.git
+cd your-repo
